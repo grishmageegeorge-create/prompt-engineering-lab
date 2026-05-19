@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_03_oneshot",
+  "model": "gpt-5.4-mini",
+  "output": "SEVERITY: Critical  \nTEAM: Mobile App Team / Authentication Team  \nLIKELY CAUSE: Null reference in `AuthManager.swift` at line 42 during login flow, likely due to missing or invalid auth state handling.  \nSUGGESTED FIX: Inspect `AuthManager.swift` line 42, add nil checks/guard clauses, and verify login inputs and auth session initialization before calling the login logic.  \nPRIORITY SCORE: 10",
+  "prompt_tokens": 168,
+  "completion_tokens": 95,
+  "latency_seconds": 1.18
+}

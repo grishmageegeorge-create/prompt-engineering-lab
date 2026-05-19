@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_08_role_fewshot",
+  "model": "gpt-5.4",
+  "output": "Triage:\nSEVERITY: Critical\nTEAM: Mobile Team\nLIKELY CAUSE: Nil object being force-unwrapped or unexpectedly accessed in `AuthManager.swift` at line 42 during the login flow, likely triggered by an uninitialised auth dependency, missing response field, or race condition.\nSUGGESTED FIX: Inspect line 42 in `AuthManager.swift` for force unwraps (`!`) or unsafe optional access, add proper nil handling/guards, validate auth response data before use, and review login button tap flow for timing issues causing intermittent initialisation failures.\nPRIORITY SCORE: 9",
+  "prompt_tokens": 280,
+  "completion_tokens": 128,
+  "latency_seconds": 3.24
+}

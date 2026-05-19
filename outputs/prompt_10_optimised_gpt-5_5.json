@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_10_optimised",
+  "model": "gpt-5.5",
+  "output": "SEVERITY: High\nTEAM: iOS Authentication Team\nLIKELY CAUSE: AuthManager.swift line 42 is dereferencing a nil optional during the login flow, likely due to missing or failed initialization of an auth-related object or response value.\nSUGGESTED FIX: Add safe optional handling and validation at AuthManager.swift line 42, ensure required auth dependencies/data are initialized before login, and add a regression test for missing/null auth values.\nPRIORITY SCORE: 9\nREASONING SUMMARY: The affected component is the iOS login/authentication flow, which is a critical entry point and crashes 80% of the time when users attempt to log in. Impact is likely broad for users on the affected app version/device/OS combination because the crash blocks app access. Ownership should sit with the iOS Authentication team since the crash is localized to AuthManager.swift.",
+  "prompt_tokens": 268,
+  "completion_tokens": 389,
+  "latency_seconds": 9.23
+}

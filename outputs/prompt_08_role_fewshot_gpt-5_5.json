@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_08_role_fewshot",
+  "model": "gpt-5.5",
+  "output": "SEVERITY: Critical  \nTEAM: Mobile iOS Team / Auth Team  \nLIKELY CAUSE: `AuthManager.swift` line 42 is likely force-unwrapping a nil optional or accessing an unexpectedly nil auth/session object during login. Since it happens 80% of the time, this may also be caused by an async race condition where credentials, auth configuration, token response, or callback data is not initialized before being used.  \nSUGGESTED FIX: Inspect `AuthManager.swift` line 42 and remove unsafe force unwraps. Add proper optional handling, validation, and error propagation around the login flow. Ensure async auth setup completes before enabling the login action. Add unit tests and crash logging around the login response/session creation path.  \nPRIORITY SCORE: 9",
+  "prompt_tokens": 280,
+  "completion_tokens": 242,
+  "latency_seconds": 6.77
+}

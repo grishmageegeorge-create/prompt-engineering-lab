@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_08_role_fewshot",
+  "model": "gpt-5.4-mini",
+  "output": "SEVERITY: Critical  \nTEAM: Mobile Team  \nLIKELY CAUSE: Force-unwrapped or nil-unsafe value in `AuthManager.swift` line 42 during login flow, likely due to missing/invalid auth response or uninitialized dependency.  \nSUGGESTED FIX: Inspect line 42 for force unwraps / implicitly unwrapped optionals, add nil handling and guard clauses, and validate login response before proceeding. Add logging and a crash repro test for the login path.  \nPRIORITY SCORE: 10",
+  "prompt_tokens": 280,
+  "completion_tokens": 109,
+  "latency_seconds": 2.6
+}

@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_03_oneshot",
+  "model": "gpt-5.5",
+  "output": "Triage:\nSEVERITY: Critical  \nTEAM: Mobile iOS / Authentication Team  \nLIKELY CAUSE: Null or unwrapped optional value in `AuthManager.swift` line 42 during login flow, likely triggered when credentials/session/auth response data is missing or invalid.  \nSUGGESTED FIX: Add proper nil checks and safe unwrapping in `AuthManager.swift`, validate login response handling, and add crash regression tests for failed/partial auth responses.  \nPRIORITY SCORE: 9",
+  "prompt_tokens": 168,
+  "completion_tokens": 154,
+  "latency_seconds": 3.89
+}

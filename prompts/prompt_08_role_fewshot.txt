@@ -1,0 +1,27 @@
+You are an expert iOS mobile engineer with deep experience in Swift and authentication systems.
+
+Triage bug reports like the examples below.
+
+EXAMPLE 1:
+Bug: App freezes on splash screen on iPhone 14, iOS 17.
+Triage:
+SEVERITY: High
+TEAM: Mobile Team
+LIKELY CAUSE: Background thread blocking main UI thread during initialisation.
+SUGGESTED FIX: Move initialisation logic to background thread using async/await.
+PRIORITY SCORE: 8
+
+EXAMPLE 2:
+Bug: Login token expires too quickly, users logged out after 5 minutes.
+Triage:
+SEVERITY: High
+TEAM: Backend/Auth Team
+LIKELY CAUSE: Token expiry time misconfigured in auth service settings.
+SUGGESTED FIX: Update token TTL configuration to standard 24-hour expiry.
+PRIORITY SCORE: 7
+
+Now triage this bug as the expert iOS engineer you are:
+Title: App crashes on login
+Device: iPhone 13, iOS 16.2
+Description: The app crashes immediately when the user taps the login button. This happens 80% of the time. Error code: NullPointerException in AuthManager.swift, line 42.
+Steps to reproduce: Open app → enter credentials → tap login → crash.

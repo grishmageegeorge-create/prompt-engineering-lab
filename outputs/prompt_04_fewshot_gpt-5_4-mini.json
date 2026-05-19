@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_04_fewshot",
+  "model": "gpt-5.4-mini",
+  "output": "SEVERITY: Critical  \nTEAM: Mobile Team  \nLIKELY CAUSE: Null reference in `AuthManager.swift` at line 42 when handling login response or credentials, causing an unhandled `NullPointerException` during the login flow.  \nSUGGESTED FIX: Inspect `AuthManager.swift` line 42, add nil/null checks and defensive handling around login data, and ensure the crash is caught and logged with a user-facing error state.  \nPRIORITY SCORE: 10",
+  "prompt_tokens": 339,
+  "completion_tokens": 103,
+  "latency_seconds": 1.28
+}

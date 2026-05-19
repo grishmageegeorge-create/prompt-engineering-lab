@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_01_zeroshot",
+  "model": "gpt-5.4-mini",
+  "output": "**Triage: High priority / P1**\n\n### Why\n- **Crash on login** affects a core user flow and blocks access to the app.\n- Reported **80% reproducibility** suggests it\u2019s frequent and likely widespread.\n- The error is specific: **`NullPointerException` in `AuthManager.swift`, line 42**, which should help engineering diagnose quickly.\n- Device/OS details are provided: **iPhone 13, iOS 16.2**.\n\n### Severity\n- **Severity:** Critical or High  \n- **Impact:** App becomes unusable for affected users during authentication\n\n### Suggested next steps\n1. **Assign to iOS/Auth team immediately**\n2. **Investigate `AuthManager.swift` line 42** for nil handling / force unwraps / missing auth response validation\n3. **Check logs and crash analytics** for frequency and affected versions\n4. **Attempt reproduction** on iPhone 13 / iOS 16.2 with the provided steps\n5. **Prioritize a hotfix** if confirmed\n\n### Notes\n- The reproduction steps are clear, but the description could be improved by including:\n  - app version\n  - account type/test credentials\n  - whether it happens on fresh install or after logout\n  - any network conditions or backend errors\n\n",
+  "prompt_tokens": 93,
+  "completion_tokens": 272,
+  "latency_seconds": 2.31
+}

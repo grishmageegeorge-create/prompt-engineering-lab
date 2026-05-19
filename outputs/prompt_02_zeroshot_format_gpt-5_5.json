@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_02_zeroshot_format",
+  "model": "gpt-5.5",
+  "output": "SEVERITY: High\nTEAM: iOS Authentication Team\nLIKELY CAUSE: A nil value is being force-unwrapped or accessed in AuthManager.swift during the login flow.\nSUGGESTED FIX: Add proper nil handling/guards around the failing value in AuthManager.swift line 42 and ensure login state dependencies are initialized before use.\nPRIORITY SCORE: 9",
+  "prompt_tokens": 153,
+  "completion_tokens": 158,
+  "latency_seconds": 4.28
+}

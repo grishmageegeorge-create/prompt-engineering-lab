@@ -1,0 +1,16 @@
+Triage bug reports like the example below.
+
+EXAMPLE:
+Bug: Button color doesn't change on dark mode.
+Triage:
+SEVERITY: Low
+TEAM: UI/UX Team
+LIKELY CAUSE: Missing dark mode style override in theme config.
+SUGGESTED FIX: Add dark mode color variant to button component stylesheet.
+PRIORITY SCORE: 3
+
+Now triage this bug:
+Title: App crashes on login
+Device: iPhone 13, iOS 16.2
+Description: The app crashes immediately when the user taps the login button. This happens 80% of the time. Error code: NullPointerException in AuthManager.swift, line 42.
+Steps to reproduce: Open app → enter credentials → tap login → crash.

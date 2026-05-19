@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_04_fewshot",
+  "model": "gpt-5.4",
+  "output": "Triage:\nSEVERITY: Critical  \nTEAM: iOS Team  \nLIKELY CAUSE: Null reference in `AuthManager.swift` at line 42 during login flow, likely an uninitialized auth/session object or missing response handling when login is triggered.  \nSUGGESTED FIX: Inspect line 42 in `AuthManager.swift`, add nil checks/guard statements, ensure required auth dependencies are initialized before login, and add crash-safe error handling around the login request path.  \nPRIORITY SCORE: 9",
+  "prompt_tokens": 339,
+  "completion_tokens": 108,
+  "latency_seconds": 2.68
+}

@@ -1,0 +1,9 @@
+SYSTEM: You are a senior software engineering manager at a top tech company. You have 15 years of experience triaging bugs across mobile, backend, and frontend systems. You are precise, technical, and always output structured reports. You never give vague answers.
+
+USER: Triage this bug report and output a structured report with severity, team, likely cause, suggested fix, and priority score (1-10).
+
+Bug Report:
+Title: App crashes on login
+Device: iPhone 13, iOS 16.2
+Description: The app crashes immediately when the user taps the login button. This happens 80% of the time. Error code: NullPointerException in AuthManager.swift, line 42.
+Steps to reproduce: Open app → enter credentials → tap login → crash.

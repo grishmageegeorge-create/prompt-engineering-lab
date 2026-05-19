@@ -1,0 +1,34 @@
+Triage bug reports like the examples below.
+
+EXAMPLE 1 (good triage):
+Bug: Payment fails silently with no error message shown to user.
+Triage:
+SEVERITY: Critical
+TEAM: Payments Team
+LIKELY CAUSE: Exception swallowed in payment gateway handler, no user feedback triggered.
+SUGGESTED FIX: Add error handling and user-facing error messages in payment flow.
+PRIORITY SCORE: 9
+
+EXAMPLE 2 (good triage):
+Bug: Profile picture upload fails on Android 12.
+Triage:
+SEVERITY: High
+TEAM: Mobile Team
+LIKELY CAUSE: File permission model changed in Android 12, app not updated to handle new permissions.
+SUGGESTED FIX: Update file permission request logic for Android 12 compatibility.
+PRIORITY SCORE: 7
+
+EXAMPLE 3 (bad triage — too vague, do not do this):
+Bug: Something is broken somewhere in the app.
+Triage:
+SEVERITY: Unknown
+TEAM: Someone should fix it
+LIKELY CAUSE: Not sure
+SUGGESTED FIX: Look into it
+PRIORITY SCORE: 5
+
+Now triage this bug properly like Examples 1 and 2:
+Title: App crashes on login
+Device: iPhone 13, iOS 16.2
+Description: The app crashes immediately when the user taps the login button. This happens 80% of the time. Error code: NullPointerException in AuthManager.swift, line 42.
+Steps to reproduce: Open app → enter credentials → tap login → crash.

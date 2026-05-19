@@ -1,0 +1,8 @@
+{
+  "prompt": "prompt_02_zeroshot_format",
+  "model": "gpt-5.4-mini",
+  "output": "SEVERITY: High\nTEAM: Mobile App / iOS Team\nLIKELY CAUSE: A nil value is being accessed in AuthManager.swift at line 42 during the login flow, causing an unhandled crash.\nSUGGESTED FIX: Add nil checks and defensive handling around the login/authentication code path at line 42, then reproduce and patch the crash condition.\nPRIORITY SCORE: 9",
+  "prompt_tokens": 153,
+  "completion_tokens": 87,
+  "latency_seconds": 1.14
+}

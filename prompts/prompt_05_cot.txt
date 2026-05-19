@@ -1,0 +1,14 @@
+Triage the following bug report. Think step by step before giving your final answer.
+
+Step 1: Identify what part of the app is affected.
+Step 2: Assess how many users are impacted and how severely.
+Step 3: Identify the likely technical cause from the error details.
+Step 4: Decide which team owns this area.
+Step 5: Suggest a fix based on your analysis.
+Step 6: Give a final structured triage.
+
+Bug Report:
+Title: App crashes on login
+Device: iPhone 13, iOS 16.2
+Description: The app crashes immediately when the user taps the login button. This happens 80% of the time. Error code: NullPointerException in AuthManager.swift, line 42.
+Steps to reproduce: Open app → enter credentials → tap login → crash.
